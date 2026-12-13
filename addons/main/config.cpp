@@ -9,8 +9,8 @@ class CfgPatches {
         weapons[] = {};
         requiredVersion = 1.62;
         requiredAddons[] = {};
-        author = "UKSF Taskforce Alpha Team";
-        authors[] = {"UKSF Taskforce Alpha Team"};
+        author = "TAG UK | 12th Armoured Battlegroup";
+        authors[] = {"TAG UK | 12th Armoured Battlegroup"};
         version = QUOTE(MAJOR.MINOR.PATCHLVL);
         versionStr = QUOTE(MAJOR.MINOR.PATCHLVL);
         versionAr[] = {MAJOR,MINOR,PATCHLVL};

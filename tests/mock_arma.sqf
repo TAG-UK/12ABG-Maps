@@ -1,5 +1,5 @@
 /**
- * UKSFTA Test Infrastructure - Mock Arma 3 Environment
+ * TAG Test Infrastructure - Mock Arma 3 Environment
  * Refactored for maximum SQFVM compatibility.
  */
 
@@ -13,7 +13,7 @@ worldName = "Altis";
 worldSize = 30720; 
 
 // --- MISSION VARIABLES ---
-_uksfta_dayTime = 12;
+_tag_dayTime = 12;
 
 // --- COMMAND EMULATIONS ---
 diag_log = { };

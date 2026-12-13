@@ -2,7 +2,7 @@
 
 ## Supported Versions
 
-The following versions of the UKSFTA DevOps Suite are currently supported with security updates:
+The following versions of the TAG DevOps Suite are currently supported with security updates:
 
 | Version | Supported          |
 | ------- | ------------------ |

@@ -2,23 +2,23 @@ diag_log "🧪 INITIATING SOVEREIGN VFS DISCOVERY AUDIT (RELATIVE)...";
 
 private _manifest = [
     // --- CARTOGRAPHY ---
-    "z/uksfta/addons/cartography/functions/fn_preInit.sqf",
-    "z/uksfta/addons/cartography/functions/fn_initCartography.sqf",
-    "z/uksfta/addons/cartography/functions/fn_handleMapDraw.sqf",
-    "z/uksfta/addons/cartography/functions/fn_toggleMode.sqf",
+    "z/tag/addons/cartography/functions/fn_preInit.sqf",
+    "z/tag/addons/cartography/functions/fn_initCartography.sqf",
+    "z/tag/addons/cartography/functions/fn_handleMapDraw.sqf",
+    "z/tag/addons/cartography/functions/fn_toggleMode.sqf",
     
     // --- ENVIRONMENT ---
-    "z/uksfta/addons/environment/functions/fn_preInit.sqf",
-    "z/uksfta/addons/environment/functions/fn_initEnvironment.sqf",
-    "z/uksfta/addons/environment/functions/fn_weatherCycle.sqf",
-    "z/uksfta/addons/environment/functions/fn_analyzeBiome.sqf",
-    "z/uksfta/addons/environment/functions/fn_getSunElevation.sqf",
-    "z/uksfta/addons/environment/functions/fn_handleThermals.sqf",
+    "z/tag/addons/environment/functions/fn_preInit.sqf",
+    "z/tag/addons/environment/functions/fn_initEnvironment.sqf",
+    "z/tag/addons/environment/functions/fn_weatherCycle.sqf",
+    "z/tag/addons/environment/functions/fn_analyzeBiome.sqf",
+    "z/tag/addons/environment/functions/fn_getSunElevation.sqf",
+    "z/tag/addons/environment/functions/fn_handleThermals.sqf",
     
     // --- CAMOUFLAGE ---
-    "z/uksfta/addons/camouflage/functions/fn_preInit.sqf",
-    "z/uksfta/addons/camouflage/functions/fn_init.sqf",
-    "z/uksfta/addons/camouflage/functions/fn_applyCamouflage.sqf"
+    "z/tag/addons/camouflage/functions/fn_preInit.sqf",
+    "z/tag/addons/camouflage/functions/fn_init.sqf",
+    "z/tag/addons/camouflage/functions/fn_applyCamouflage.sqf"
 ];
 
 private _found = 0;

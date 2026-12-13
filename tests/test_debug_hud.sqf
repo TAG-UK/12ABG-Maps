@@ -13,25 +13,25 @@ _fn_getUnitTrait = {
 };
 
 // --- SETUP STATE ---
-uksfta_environment_debugHUD = true;
-missionNamespace setVariable ["UKSFTA_Environment_Biome", "ARID"];
+tag_environment_debugHUD = true;
+missionNamespace setVariable ["TAG_Environment_Biome", "ARID"];
 missionNamespace setVariable ["ace_weather_currentTemperature", 42.5];
-missionNamespace setVariable ["UKSFTA_Environment_Interference", 0.35];
+missionNamespace setVariable ["TAG_Environment_Interference", 0.35];
 player setVariable ["camouflageCoef", 0.5];
 player setVariable ["audibleCoef", 1.2];
 
 // --- EXTRACT LOGIC FROM SOURCE (SHADOWED) ---
 private _logic = {
-    private _header = "<t color='#4caf50' size='1.2' font='RobotoCondensedBold'>UKSFTA TELEMETRY</t><br/>";
+    private _header = "<t color='#4caf50' size='1.2' font='RobotoCondensedBold'>TAG TELEMETRY</t><br/>";
     private _div = "<t color='#aaaaaa' size='0.8'>----------------------------</t><br/>";
     
-    if (uksfta_environment_debugHUD) then {
-        private _biome = missionNamespace getVariable ["UKSFTA_Environment_Biome", "PENDING"];
+    if (tag_environment_debugHUD) then {
+        private _biome = missionNamespace getVariable ["TAG_Environment_Biome", "PENDING"];
         private _camo = [player, "camouflageCoef"] call _fn_getUnitTrait;
         private _audit = [player, "audibleCoef"] call _fn_getUnitTrait;
         
         private _temp = missionNamespace getVariable ["ace_weather_currentTemperature", 0];
-        private _interference = missionNamespace getVariable ["UKSFTA_Environment_Interference", 0];
+        private _interference = missionNamespace getVariable ["TAG_Environment_Interference", 0];
         
         private _txt = _header + _div;
         _txt = _txt + format ["<t align='left'>BIOME:</t><t align='right' color='#ffffff'>%1</t><br/>", _biome];

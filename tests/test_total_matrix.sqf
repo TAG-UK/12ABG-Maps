@@ -35,21 +35,21 @@ private _fnc_linear = {
 
     {
         private _preset = _x;
-        uksfta_environment_preset = _preset;
-        missionNamespace setVariable ["UKSFTA_Environment_Biome", _biome];
+        tag_environment_preset = _preset;
+        missionNamespace setVariable ["TAG_Environment_Biome", _biome];
 
         {
-            _uksfta_dayTime = _x;
+            _tag_dayTime = _x;
             {
-                _uksfta_overcast = _x;
-                _uksfta_rain = _uksfta_overcast;
+                _tag_overcast = _x;
+                _tag_rain = _tag_overcast;
 
                 // 1. Fluid Solar Math
-                private _sunAlt = sin ((_uksfta_dayTime - 6) * 15) * 90;
+                private _sunAlt = sin ((_tag_dayTime - 6) * 15) * 90;
                 private _sunFactor = ([0, _maxPossibleAlt, _sunAlt, 0, 1] call _fnc_linear) max 0;
 
-                private _rawTemp = (_tMin + ((_tMax - _tMin) * _sunFactor) - (_uksfta_overcast * 4.0));
-                private _rawHumid = (_baseHumid + (_uksfta_rain * 0.15)) min 1.0;
+                private _rawTemp = (_tMin + ((_tMax - _tMin) * _sunFactor) - (_tag_overcast * 4.0));
+                private _rawHumid = (_baseHumid + (_tag_rain * 0.15)) min 1.0;
 
                 // 2. SOFT SCALING (Arcade)
                 private _finalTemp = _rawTemp;
@@ -61,7 +61,7 @@ private _fnc_linear = {
                 };
 
                 diag_log format ["  📊 [%1][%2] T:%3 W:%4 | SUN:%5 | ACE_T:%6C | ACE_H:%7", 
-                    _biome, _preset, _uksfta_dayTime, _uksfta_overcast,
+                    _biome, _preset, _tag_dayTime, _tag_overcast,
                     ([_sunAlt, 2] call CBA_fnc_formatNumber), 
                     ([_finalTemp, 2] call CBA_fnc_formatNumber),
                     ([_finalHumid, 2] call CBA_fnc_formatNumber)

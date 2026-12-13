@@ -1,12 +1,12 @@
-// UKSFTA Forensic Audit Hook
+// TAG Forensic Audit Hook
 // Performs native structural and path-integrity checks within HEMTT.
 
-print("🛡️ [HEMTT] Starting UKSFTA Forensic Audit...");
+print("🛡️ [HEMTT] Starting TAG Forensic Audit...");
 
 let project_name = HEMTT.project().name();
 let clean_project_name = project_name.to_lower();
-// Remove UKSFTA- prefix if present
-if clean_project_name.index_of("uksfta-") == 0 {
+// Remove TAG- prefix if present
+if clean_project_name.index_of("tag-") == 0 {
     clean_project_name = clean_project_name.sub_string(7);
 }
 
@@ -28,8 +28,8 @@ if (addons_dir.exists()) {
                 let prefix_content = prefix_path.open_file().read();
                 if (prefix_content.len() > 0) {
                     let low_prefix = prefix_content.to_lower();
-                    if (low_prefix.index_of("z\\uksfta\\addons") < 0) {
-                        print("  ⚠️ [FORENSIC] " + addon_name + ": $PBOPREFIX$ does not follow unit standard (z\\uksfta\\addons\\...)");
+                    if (low_prefix.index_of("z\\tag\\addons") < 0) {
+                        print("  ⚠️ [FORENSIC] " + addon_name + ": $PBOPREFIX$ does not follow unit standard (z\\tag\\addons\\...)");
                     }
                 } else {
                     print("  ❌ [FORENSIC] " + addon_name + ": $PBOPREFIX$ is empty!");

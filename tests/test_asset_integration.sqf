@@ -1,5 +1,5 @@
 /**
- * UKSFTA Test - Asset Integration Verification
+ * TAG Test - Asset Integration Verification
  */
 
 #include "mock_arma.sqf"
@@ -8,15 +8,15 @@ diag_log "🧪 Testing Asset Integration...";
 
 // Test 1: Audio Config - Bullet Impact Sounds
 private _expectedAudioSounds = [
-    "uksfta_bullet_hit_1", "uksfta_bullet_hit_2", "uksfta_bullet_hit_3", "uksfta_bullet_hit_4",
-    "uksfta_bullet_hit_5", "uksfta_bullet_hit_6", "uksfta_bullet_hit_7", "uksfta_bullet_hit_8"
+    "tag_bullet_hit_1", "tag_bullet_hit_2", "tag_bullet_hit_3", "tag_bullet_hit_4",
+    "tag_bullet_hit_5", "tag_bullet_hit_6", "tag_bullet_hit_7", "tag_bullet_hit_8"
 ];
 
 private _audioConfigValid = true;
 {
     // In a real test, we'd check if the sound is defined in config
     // For now, just verify the naming convention
-    if !(_x find "uksfta_bullet_hit_" == 0) then {
+    if !(_x find "tag_bullet_hit_" == 0) then {
         _audioConfigValid = false;
     };
 } forEach _expectedAudioSounds;
@@ -29,13 +29,13 @@ if (_audioConfigValid) then {
 
 // Test 2: Environment Config - Impact Models
 private _expectedImpactModels = [
-    "uksfta_impact_gib_01", "uksfta_impact_gib_02", "uksfta_impact_gib_03", "uksfta_impact_gib_04",
-    "uksfta_impact_gib_05", "uksfta_impact_gib_06", "uksfta_impact_gib_07", "uksfta_impact_gib_08",
-    "uksfta_impact_gib_09", "uksfta_impact_gib_10", "uksfta_impact_gib_11", "uksfta_impact_gib_12",
-    "uksfta_impact_gib_13", "uksfta_impact_gib_14", "uksfta_impact_gib_15", "uksfta_impact_gib_16",
-    "uksfta_impact_gib_17", "uksfta_impact_gib_18", "uksfta_impact_gib_19", "uksfta_impact_gib_20",
-    "uksfta_impact_gib_21", "uksfta_impact_gib_22", "uksfta_impact_gib_23", "uksfta_impact_gib_24",
-    "uksfta_impact_gib_25"
+    "tag_impact_gib_01", "tag_impact_gib_02", "tag_impact_gib_03", "tag_impact_gib_04",
+    "tag_impact_gib_05", "tag_impact_gib_06", "tag_impact_gib_07", "tag_impact_gib_08",
+    "tag_impact_gib_09", "tag_impact_gib_10", "tag_impact_gib_11", "tag_impact_gib_12",
+    "tag_impact_gib_13", "tag_impact_gib_14", "tag_impact_gib_15", "tag_impact_gib_16",
+    "tag_impact_gib_17", "tag_impact_gib_18", "tag_impact_gib_19", "tag_impact_gib_20",
+    "tag_impact_gib_21", "tag_impact_gib_22", "tag_impact_gib_23", "tag_impact_gib_24",
+    "tag_impact_gib_25"
 ];
 
 private _impactModelsValid = count _expectedImpactModels == 25; // Basic count check
