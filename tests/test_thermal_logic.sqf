@@ -1,6 +1,6 @@
 #include "mock_arma.sqf"
 /**
- * UKSFTA Test - Thermal Management
+ * TAG Test - Thermal Management
  */
 
 diag_log "🧪 Testing Thermal Engine (STRICT AUDIT)...";

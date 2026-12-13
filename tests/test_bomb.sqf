@@ -5,6 +5,6 @@ diag_log "🧪 INITIATING BOMB TEST...";
 private _error = "stutter"
 
 // 2. Runtime Error: Undefined Variable
-private _crash = _undefined_variable_uksfta + 10;
+private _crash = _undefined_variable_tag + 10;
 
 diag_log "🏁 SHOULD NEVER REACH HERE";

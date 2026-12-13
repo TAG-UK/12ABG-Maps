@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-# UKSFTA Physical VFS Audit (Corrected Path Logic)
+# TAG Physical VFS Audit (Corrected Path Logic)
 
 echo "🧪 INITIATING PHYSICAL VFS MAPPING AUDIT..."
 
-WS="/ext/Development/UKSFTA-Maps"
+WS="/ext/Development/12ABG-Maps"
 ERRORS=0
 
 check_file() {
@@ -22,7 +22,7 @@ check_file() {
 
 # --- CARTOGRAPHY ---
 BASE="$WS/addons/cartography"
-V="\z\uksfta\addons\cartography"
+V="\z\tag\addons\cartography"
 check_file "$V\functions\fn_preInit.sqf" "$BASE" "functions/fn_preInit.sqf"
 check_file "$V\functions\fn_initCartography.sqf" "$BASE" "functions/fn_initCartography.sqf"
 check_file "$V\functions\fn_handleMapDraw.sqf" "$BASE" "functions/fn_handleMapDraw.sqf"
@@ -30,7 +30,7 @@ check_file "$V\functions\fn_toggleMode.sqf" "$BASE" "functions/fn_toggleMode.sqf
 
 # --- ENVIRONMENT ---
 BASE="$WS/addons/environment"
-V="\z\uksfta\addons\environment"
+V="\z\tag\addons\environment"
 check_file "$V\functions\fn_preInit.sqf" "$BASE" "functions/fn_preInit.sqf"
 check_file "$V\functions\fn_initEnvironment.sqf" "$BASE" "functions/fn_initEnvironment.sqf"
 check_file "$V\functions\fn_weatherCycle.sqf" "$BASE" "functions/fn_weatherCycle.sqf"
@@ -40,7 +40,7 @@ check_file "$V\functions\fn_handleThermals.sqf" "$BASE" "functions/fn_handleTher
 
 # --- CAMOUFLAGE ---
 BASE="$WS/addons/camouflage"
-V="\z\uksfta\addons\camouflage"
+V="\z\tag\addons\camouflage"
 check_file "$V\functions\fn_preInit.sqf" "$BASE" "functions/fn_preInit.sqf"
 check_file "$V\functions\fn_init.sqf" "$BASE" "functions/fn_init.sqf"
 check_file "$V\functions\fn_applyCamouflage.sqf" "$BASE" "functions/fn_applyCamouflage.sqf"

@@ -1,6 +1,6 @@
 #include "mock_arma.sqf"
 /**
- * UKSFTA Test - Camouflage Matrix
+ * TAG Test - Camouflage Matrix
  */
 
 diag_log "🧪 INITIATING CAMOUFLAGE MATRIX AUDIT...";

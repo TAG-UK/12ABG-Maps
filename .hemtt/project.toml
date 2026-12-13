@@ -1,6 +1,6 @@
-name = "UKSF Task Force Alpha - Maps Modpack"
-author = "UKSF Taskforce Alpha Team"
-prefix = "uksfta"
+name = "TAG UK | 12th Armoured Battlegroup - Maps Modpack"
+author = "TAG UK | 12th Armoured Battlegroup"
+prefix = "tag"
 mainprefix = "z"
 
 
@@ -25,7 +25,7 @@ workshop_id = "3662499431"
 workshop_tags = ["Mod", "Map", "Addon"]
 
 [hemtt.signing]
-authority = "UKSFTA"
+authority = "TAG"
 
 [hemtt.include]
 "include" = ""

@@ -1,5 +1,5 @@
 /**
- * UKSFTA Realism - FX Logic Validation
+ * TAG Realism - FX Logic Validation
  */
 
 private _results = [];

@@ -10,22 +10,22 @@ private _errors = 0;
     private _biome = _x;
     {
         private _preset = _x;
-        uksfta_environment_preset = _preset;
-        missionNamespace setVariable ["UKSFTA_Environment_Biome", _biome];
+        tag_environment_preset = _preset;
+        missionNamespace setVariable ["TAG_Environment_Biome", _biome];
 
         for "_h" from 0 to 23 step 4 do { // Sample every 4 hours
-            _uksfta_dayTime = _h;
+            _tag_dayTime = _h;
             
             for "_w" from 0 to 1 step 0.5 do { // Weather intensities
-                _uksfta_overcast = _w;
-                _uksfta_rain = _w * 0.5;
-                _uksfta_fog = _w * 0.2;
+                _tag_overcast = _w;
+                _tag_rain = _w * 0.5;
+                _tag_fog = _w * 0.2;
 
                 // --- EXECUTE SHADOWED TRACE ---
-                private _sunAlt = sin ((_uksfta_dayTime - 6) * 15) * 90;
-                private _multiplier = [1.0, 0.2] select (uksfta_environment_preset == "ARCADE");
-                private _noise = ((_uksfta_overcast * 0.2) + (_uksfta_rain * 0.3) + (_uksfta_fog * 0.5)) * _multiplier;
-                if (uksfta_environment_preset == "REALISM" && _biome == "ARID" && (_sunAlt > 20)) then {
+                private _sunAlt = sin ((_tag_dayTime - 6) * 15) * 90;
+                private _multiplier = [1.0, 0.2] select (tag_environment_preset == "ARCADE");
+                private _noise = ((_tag_overcast * 0.2) + (_tag_rain * 0.3) + (_tag_fog * 0.5)) * _multiplier;
+                if (tag_environment_preset == "REALISM" && _biome == "ARID" && (_sunAlt > 20)) then {
                     _noise = (_noise + ((_sunAlt / 90.0) * 0.4)) min 1.0;
                 };
 
