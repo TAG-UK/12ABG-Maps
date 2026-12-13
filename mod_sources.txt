@@ -1,47 +1,107 @@
-# Paste Steam Workshop URLs or IDs below.
-# Format: URL/ID # Tag (Optional)
-# Example: 450814997 # Weekend Ops, Core
+version = 2
 
-# Training Maps
-https://steamcommunity.com/sharedfiles/filedetails/?id=2983546566 # Training Map | Dagger Island
-#
-https://steamcommunity.com/sharedfiles/filedetails/?id=2214384530 # Scottish Highlands 
-#
-https://steamcommunity.com/sharedfiles/filedetails/?id=2026526896 # Copehill Down, England
-#
-https://steamcommunity.com/sharedfiles/filedetails/?id=2782377874 # MOUT Training Facility
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=2214384530"
+name = "Scottish Highlands"
 
-# Assets
-https://steamcommunity.com/sharedfiles/filedetails/?id=3336740643 # Milsim Structures
-https://steamcommunity.com/sharedfiles/filedetails/?id=3555295736 # Modular Cages & Armory
-https://steamcommunity.com/sharedfiles/filedetails/?id=2975882889 # Modular Shoothouse Parts
-https://steamcommunity.com/sharedfiles/filedetails/?id=2958273599 # Modular Warehouse Parts
-https://steamcommunity.com/sharedfiles/filedetails/?id=3716493672 # Modular Ship Interior
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=2026526896"
+name = "Copehill Down, England"
 
-https://steamcommunity.com/sharedfiles/filedetails/?id=1960024802 # PLP All in One
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=2321323632"
+name = "Canadian Forces Base Moosehead"
 
-https://steamcommunity.com/sharedfiles/filedetails/?id=686802825 # Eden Objects
-https://steamcommunity.com/sharedfiles/filedetails/?id=882231372 # Eden Extended Objects
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=2255211315"
+name = "RKSL Bovington Test Area"
 
-https://steamcommunity.com/sharedfiles/filedetails/?id=962938144 # MBG Buildings Killhouses (Arma3 Remaster)
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=3336740643"
+name = "Milsim Structures"
 
-https://steamcommunity.com/sharedfiles/filedetails/?id=941263726 # Sullen Skies for CUP Terrains
-https://steamcommunity.com/sharedfiles/filedetails/?id=2216393505 # Sullen Skies - Scottish Highlands
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=3555295736"
+name = "Modular Cages & Armory"
 
-https://steamcommunity.com/sharedfiles/filedetails/?id=2822758266 # Deformer
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=2975882889"
+name = "Modular Shoothouse Parts"
 
-https://steamcommunity.com/sharedfiles/filedetails/?id=520618345 # Jbad
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=2958273599"
+name = "Modular Warehouse Parts"
 
-# Main Campaign
-https://steamcommunity.com/sharedfiles/filedetails/?id=909547724 # LYTHIUM
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=3716493672"
+name = "Modular Ship Interior"
 
-# Side Operations
-https://steamcommunity.com/sharedfiles/filedetails/?id=1726494027 # Kujari
-https://steamcommunity.com/sharedfiles/filedetails/?id=3078351739 # Kunduz River
-https://steamcommunity.com/sharedfiles/filedetails/?id=682140680 # kerama Islands
-https://steamcommunity.com/sharedfiles/filedetails/?id=2829330653 # North Takistan
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=1960024802"
+name = "PLP All in One"
 
-[ignore]
-# List mods to exclude from download/sync below
-https://steamcommunity.com/sharedfiles/filedetails/?id=450814997 # Core | CBA_A3
-https://steamcommunity.com/sharedfiles/filedetails/?id=583496184 # Terrain | CUP Terrains - Core
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=686802825"
+name = "Eden Objects"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=882231372"
+name = "Eden Extended Objects"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=962938144"
+name = "MBG Buildings Killhouses (Arma3 Remaster)"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=2822758266"
+name = "Deformer"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=3854088992"
+name = "Deformer Extended"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=520618345"
+name = "Jbad"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=2258347913"
+name = "@Sangin.v4"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=909547724"
+name = "LYTHIUM"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=2781043850"
+name = "Bala Murghab, Afghanistan"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=2917444360"
+name = "Global Ops Terrains"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=937515516"
+name = "G.O.S N'Djenahoud"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=2947655994"
+name = "Sumava"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=3834003487"
+name = "Sumava + Sumava Winter"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=1508091616"
+name = "Metis Marker"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=450814997"
+role = "ignore"
+enabled = false
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=583496184"
+role = "ignore"
+enabled = false
