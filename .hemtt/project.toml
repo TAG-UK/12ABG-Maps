@@ -6,6 +6,7 @@ mainprefix = "z"
 
 [version]
 path = "addons/main/script_version.hpp"
+git_hash = 0
 
 [files]
 include = [
@@ -30,3 +31,10 @@ authority = "TAG"
 [hemtt.include]
 "include" = ""
 "include/x/cba/addons/main" = "x/cba/addons/main"
+
+[hemtt.publish]
+title = "TAG UK | 12th Armoured Battlegroup - Maps Modpack"
+language = "english"
+tags = ["Mod"]
+description = ".hemtt/WORKSHOP.md"
+changelog = ".hemtt/CHANGELOG.md"
